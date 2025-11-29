@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Creepster&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Lobster&family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Creepster&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Lobster&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme{
+  --font-roboto:"Roboto", arial;
+  --font-merriweather:'Merriweather', serif;
+};
+@layer base{
+  a:hover{
+    background-color: darkslategrey;
+    
+  }
+  
+  a{
+    padding: 4px;
+    border-radius: 6px;
+  }
+};
+@plugin "daisyui" {
+   themes:  dark, light, forest, black, halloween, aqua, luxury, cyberpunk; 
+
+};
+
+  
